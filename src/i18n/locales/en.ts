@@ -73,6 +73,9 @@ export const en: Dict = {
   'settings.hide': 'Hide',
   'settings.model': 'Model',
   'settings.baseUrl': 'Base URL',
+  'settings.maxTokens': 'Max Tokens',
+  'settings.maxTokensHint':
+    'Maximum tokens for LLM responses. Default: 8192. For design tasks requiring large artifacts (15-30k tokens), increase to 32768 or higher.',
   'settings.apiHint':
     'Calls go directly from this browser to the base URL you set. No proxy. The key never leaves localStorage.',
   'settings.skipForNow': 'Skip for now',
