@@ -27,6 +27,9 @@ export interface AppConfig {
   // Pre-existing configs without this field fall through to the agent's
   // declared default.
   agentModels?: Record<string, AgentModelChoice>;
+  // Maximum tokens for LLM responses. Defaults to 8192 if unset.
+  // For design tasks requiring large artifacts (15-30k tokens), increase to 32768 or higher.
+  maxTokens?: number;
 }
 
 export type AgentEvent =
