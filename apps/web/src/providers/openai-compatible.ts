@@ -98,6 +98,8 @@ export function isOpenAICompatible(model: string, baseUrl: string): boolean {
   // MiMo
   if (m.startsWith('mimo')) return true;
   if (u.includes('xiaomimimo.com/v1')) return true;
+  // MiniMax OpenAI-compatible
+  if (u.includes('api.minimaxi.com/v1')) return true;
   // DeepSeek
   if (m.startsWith('deepseek')) return true;
   if (u.includes('api.deepseek')) return true;
