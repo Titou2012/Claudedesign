@@ -193,6 +193,15 @@ export interface Dict {
   'newproj.audioDurationSeconds': string;
   'newproj.voiceLabel': string;
   'newproj.voicePlaceholder': string;
+  'newproj.promptTemplateLabel': string;
+  'newproj.promptTemplateNoneTitle': string;
+  'newproj.promptTemplateNoneSub': string;
+  'newproj.promptTemplateRefSub': string;
+  'newproj.promptTemplateSearch': string;
+  'newproj.promptTemplateEmpty': string;
+  'newproj.promptTemplateBodyLabel': string;
+  'newproj.promptTemplateOptimizeHint': string;
+  'newproj.promptTemplateEmptyBodyNote': string;
 
   // Prompt templates
   'promptTemplates.searchPlaceholder': string;
@@ -204,6 +213,7 @@ export interface Dict {
   'promptTemplates.openPreviewTitle': string;
   'promptTemplates.sourcePrefix': string;
   'promptTemplates.fetchError': string;
+  'promptTemplates.fetchRetry': string;
   'promptTemplates.promptLabel': string;
   'promptTemplates.copyPrompt': string;
   'promptTemplates.copyDone': string;
